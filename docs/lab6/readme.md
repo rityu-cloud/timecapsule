@@ -93,4 +93,4 @@ Elastic IP больше не нужен, потому что **Application Load 
 
 ## архитектура 
 
-![](img/arc.png)
+![](img/arc1.png)
