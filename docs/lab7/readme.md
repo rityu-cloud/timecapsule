@@ -1,5 +1,5 @@
 # Борисенко Дарья IA2403 ( informatica aplicata )
-## лабораторная работа номер 6
+## лабораторная работа номер 7
 https://github.com/rityu-cloud/timecapsule.git
 
 ## Задание 1 
