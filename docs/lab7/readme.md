@@ -1,5 +1,6 @@
-## Отчет по 7 лабе 
-
+# Борисенко Дарья IA2403 ( informatica aplicata )
+## лабораторная работа номер 6
+https://github.com/rityu-cloud/timecapsule.git
 
 ## Задание 1 
 
