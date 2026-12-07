@@ -266,7 +266,7 @@ Scaling.
 две EC2-инстанции со статусом `InService` и `Healthy`; Desired capacity
 равна 2, диапазон масштабирования --- от 2 до 4.
 
-![](img/Screenshot_8.png)
+![](img/Screenshot_16.png)
 ![](img/Screenshot_9.png)
 
 **Важно для финальной сдачи:** в предоставленных материалах нет URL Pull
