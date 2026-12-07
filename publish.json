@@ -1,0 +1,4 @@
+{
+  "TopicArn": "arn:aws:sns:eu-north-1:960328030921:lab7-reviews",
+  "Message": "{\"id\":\"r-8\",\"text\":\"No rating provided\"}"
+}
