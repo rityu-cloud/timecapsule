@@ -727,3 +727,6 @@ HTTP health check.
 После подготовки AMI выполнен Instance Refresh Auto Scaling Group;
 обновление завершилось со статусом `Successful`, а группа содержит две
 здоровые инстанции.
+
+
+ИЗМЕНЕНИЯ 
